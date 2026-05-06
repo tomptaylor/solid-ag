@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "lib": ["ESNext", "DOM", "DOM.Iterable"], // Add DOM so it knows what a 'div' is
+    "target": "ESNext",
+    "module": "Preserve",
+    "moduleDetection": "force",
+
+    // CHANGE THESE TWO LINES:
+    "jsx": "preserve",
+    "jsxImportSource": "solid-js",
+
+    "allowJs": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "noEmit": true,
+    "strict": true,
+    "skipLibCheck": true
+  }
+}
